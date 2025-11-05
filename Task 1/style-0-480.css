@@ -1,0 +1,80 @@
+@media (max-width: 480px)
+{
+    body
+    {
+        align-items: flex-start;
+        height: auto;
+        padding: 15px;
+    }
+
+    .container
+    {
+        width: 100%;
+        padding: 20px;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .first,
+    .second
+    {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .addI
+    {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    #addB
+    {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    #addB button
+    {
+        width: 100%;
+    }
+
+    .info
+    {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .inputS
+    {
+        height: 120px;
+    }
+
+    .sortD
+    {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: space-between;
+    }
+
+    .sortBN,
+    .sortBV
+    {
+        flex: 1 1 48%;
+    }
+
+    .delete
+    {
+        flex-basis: 100%;
+    }
+
+    .sortD button
+    {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+    }
+}

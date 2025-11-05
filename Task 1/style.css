@@ -1,0 +1,104 @@
+body
+{
+    background: #5b8cc4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.container
+{
+    background: #fff;
+    width: 450px;
+    padding: 25px 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+h1
+{
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+label
+{
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.inputF,
+.inputS
+{
+    width: 100%;
+    padding: 6px;
+    font-size: 14px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.inputS
+{
+    height: 160px;
+    resize: none;
+}
+
+button
+{
+    padding: 6px 12px;
+    font-size: 13px;
+    border: 1px solid #888;
+    border-radius: 3px;
+    background-color: #f3f3f3;
+    cursor: pointer;
+    font-family: inherit;
+    width: 100%;
+}
+
+.first
+{
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.addI
+{
+    flex-grow: 1;
+    margin-right: 15px;
+    flex-basis: 0;
+}
+
+#addB
+{
+    width: 120px;
+}
+
+.second
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.info
+{
+    flex-grow: 1;
+    margin-right: 15px;
+    flex-basis: 0;
+}
+
+.sortD
+{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 120px;
+}
