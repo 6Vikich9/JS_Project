@@ -1,4 +1,5 @@
-let objectDiv = document.createElement('object');
+let objectDiv = document.createElement('div');
+objectDiv.classList.add('users-grid');
 document.body.appendChild(objectDiv);
 fetch('https://jsonplaceholder.typicode.com/users')
     .then(res => res.json())
@@ -29,7 +30,6 @@ fetch('https://jsonplaceholder.typicode.com/users')
                 });
 
                 userItem.append(userId, userName, buttonMI);
-                objectDiv.appendChild(document.createElement('br'));
                 objectDiv.appendChild(userItem);
 
             }
