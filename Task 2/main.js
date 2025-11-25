@@ -15,11 +15,11 @@ fetch('https://jsonplaceholder.typicode.com/users')
 
                 const userId =document.createElement('p');
                 userId.classList.add('user-id');
-                userId. innerText = `Id: ${user.id}`;
+                userId. innerText = `${user.id}`;
 
                 const userName =document.createElement('p');
                 userName.classList.add('user-name');
-                userName. innerText = `Name: ${user.name}`;
+                userName. innerText = `${user.name}`;
 
                 let buttonMI = document.createElement('button');
                 buttonMI.classList.add('buttonMI');
