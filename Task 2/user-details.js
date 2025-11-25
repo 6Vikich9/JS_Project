@@ -1,12 +1,12 @@
 const urlParams = new URLSearchParams(window.location.search);
 const userId = urlParams.get('id');
 
-const objectDiv = document.createElement('infoDiv');
-objectDiv.id = 'info';
-document.body.appendChild(objectDiv);
-
 const infoDiv = document.createElement('div');
 infoDiv.classList.add('user-info');
+
+const objectDiv = document.createElement('div');
+objectDiv.id = 'info';
+document.body.appendChild(objectDiv);
 
 fetch(`https://jsonplaceholder.typicode.com/users/${userId}`)
     .then(res => res.json())
@@ -15,11 +15,11 @@ fetch(`https://jsonplaceholder.typicode.com/users/${userId}`)
         {
             const userIdD = document.createElement('p');
             userIdD.classList.add('user-id')
-            userIdD.innerText = `Id: ${user.id}`;
+            userIdD.innerText = `${user.id}`;
 
             const userName = document.createElement('p');
             userName.classList.add('user-name');
-            userName.innerText = `Name: ${user.name}`;
+            userName.innerText = `${user.name}`;
 
             const userUsername = document.createElement('p');
             userUsername.classList.add('user-username');
@@ -78,7 +78,7 @@ fetch(`https://jsonplaceholder.typicode.com/users/${userId}`)
 
                             const postTitle = document.createElement('p');
                             postTitle.classList.add('post-title');
-                            postTitle.innerText = `Title post: ${post.title}`;
+                            postTitle.innerText = `${post.title}`;
 
                             const buttonDet = document.createElement('button');
                             buttonDet.classList.add('buttonDet');
@@ -97,7 +97,7 @@ fetch(`https://jsonplaceholder.typicode.com/users/${userId}`)
                     });
             });
 
-            infoDiv.append(userIdD, userName, userUsername, userEmail, userAddress, userPhone, userWebsite, userCompany,
-                buttonPost);
+            infoDiv.append(userIdD, userName, userUsername, userEmail, userAddress, userPhone, userWebsite, userCompany);
             objectDiv.appendChild(infoDiv);
+            objectDiv.appendChild(buttonPost);
     });
