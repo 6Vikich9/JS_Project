@@ -1,7 +1,7 @@
 const urlParams = new URLSearchParams(window.location.search);
 const postId = urlParams.get('postId');
 
-const objectDiv = document.createElement('detailsDiv');
+const objectDiv = document.createElement('div');
 objectDiv.id = 'details';
 document.body.appendChild(objectDiv);
 
@@ -15,22 +15,27 @@ fetch(`https://jsonplaceholder.typicode.com/posts/${postId}`)
         {
             const userIdP = document.createElement('p');
             userIdP.classList.add('post-item-user-id');
-            userIdP.innerText = `User id: ${post.userId}`;
+            userIdP.innerText = `${post.userId}`;
 
             const postIdI = document.createElement('p');
             postIdI.classList.add('post-item-id');
-            postIdI.innerText = `Post id: ${post.id}`;
+            postIdI.innerText = `Id: ${post.id}`;
 
             const postTitle = document.createElement('p');
             postTitle.classList.add('post-title');
-            postTitle.innerText = `Title: ${post.title}`;
+            postTitle.innerText = `${post.title}`;
 
             const postBody = document.createElement('p');
             postBody.classList.add('post-body');
-            postBody.innerText = `Body: ${post.body}`;
+            postBody.innerText = `${post.body}`;
 
             const commentsDiv = document.createElement('div');
             commentsDiv.classList.add('comments');
+
+            const commentTitle = document.createElement('p');
+            commentTitle.classList.add('comment-title');
+            commentTitle.innerText = `Comments: `;
+            commentsDiv.appendChild(commentTitle);
 
             fetch(`https://jsonplaceholder.typicode.com/posts/${postId}/comments`)
                 .then(res => res.json())
@@ -44,14 +49,14 @@ fetch(`https://jsonplaceholder.typicode.com/posts/${postId}`)
 
                             const commentBody = document.createElement('p');
                             commentBody.classList.add('comment-item-body');
-                            commentBody.innerText = `Comments: ${comment.body}`;
+                            commentBody.innerText = `${comment.body}`;
 
                             commentDiv.append(commentBody);
                             commentsDiv.appendChild(commentDiv);
                         }
-                            objectDiv.appendChild(commentsDiv);
+                        objectDiv.appendChild(commentsDiv);
                     })
 
             postDiv.append(userIdP, postIdI, postTitle, postBody, commentsDiv);
             objectDiv.appendChild(postDiv);
-    });
+        });
